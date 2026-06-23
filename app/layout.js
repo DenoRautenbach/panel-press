@@ -1,4 +1,5 @@
 import { Bangers, Comic_Neue, Permanent_Marker } from "next/font/google";
+import Navbar from "@/components/Navbar";
 import "./globals.css";
 
 const bangers = Bangers({
@@ -37,10 +38,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${bangers.variable} ${comicNeue.variable} ${permanentMarker.variable} antialiased`}
       >
+        <Navbar />
         {children}
       </body>
     </html>
